@@ -1,0 +1,19 @@
+{
+  "name": "bun-react-hono-app",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --watch server.ts",
+    "build": "bun build client/index.tsx --outdir=public --target=browser",
+    "start": "bun run server.ts"
+  },
+  "dependencies": {
+    "hono": "^4.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0"
+  }
+}
