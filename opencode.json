@@ -5,16 +5,21 @@
   ],
   "agent": {
     "build": {
-      "mode": "primary",
-      "model": "anthropic/claude-sonnet-4-5"
+      "mode": "primary"
     },
     "plan": {
       "mode": "primary",
-      "model": "anthropic/claude-sonnet-4-5",
       "permission": {
         "edit": "deny",
         "bash": "ask"
       }
+    }
+  },
+  "mcp": {
+    "Excalidraw": {
+      "type": "remote",
+      "url": "https://excalidraw-mcp-app.vercel.app/mcp",
+      "enabled": true
     }
   }
 }

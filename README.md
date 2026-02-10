@@ -1,4 +1,4 @@
-# Bun + React + Hono Hello World
+# Bun + React + Hono Hello World!!
 
 A simple full-stack application using Bun, React, and Hono.
 
